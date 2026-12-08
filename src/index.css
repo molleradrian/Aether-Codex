@@ -275,3 +275,9 @@ body {
 .eq-bar-2 { animation: eq-2 0.65s ease-in-out infinite; }
 .eq-bar-3 { animation: eq-3 0.85s ease-in-out infinite; }
 .eq-bar-4 { animation: eq-4 0.70s ease-in-out infinite; }
+
+/* Preserve a clear keyboard focus ring when utility classes suppress outlines. */
+:where(a[href], button, input, select, textarea, summary, [tabindex], [contenteditable="true"]):focus-visible {
+  outline: 3px solid Highlight !important;
+  outline-offset: 3px !important;
+}
